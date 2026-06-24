@@ -1,0 +1,563 @@
+{
+  "total_candidates": 1331,
+  "candidates_with_r1": 47,
+  "candidates_predicted": 1232,
+  "candidates_unpredicted": 52,
+  "avg_confidence": 0.6546128246753248,
+  "date_distribution": {
+    "2025-11-25": 22,
+    "2025-11-26": 48,
+    "2025-11-27": 2,
+    "2025-12-03": 317,
+    "2025-12-04": 4,
+    "2025-12-10": 1,
+    "2026-01-20": 185,
+    "2026-01-21": 61,
+    "2026-01-28": 108,
+    "2026-01-31": 157,
+    "2026-03-28": 374
+  },
+  "skills_distribution": {
+    "Full stack Engineers - Python": 349,
+    "Java Front End Developer - React JS": 140,
+    "Python + Playwright": 101,
+    "Dev Escalation Engineer": 93,
+    "Power BI Developer": 53,
+    "Devops Linux": 48,
+    "Infrastructure Networking": 45,
+    "Principal Cloud Developer ": 40,
+    "Go Lang, Kubernetes": 38,
+    "Principal Cloud Manager ": 33,
+    "Full stack Engineers - Java, Springboot": 31,
+    "Go Lang + Python": 27,
+    "Engineering Manager": 25,
+    "React JS + UI": 24,
+    "Devops Engineer SRE": 17
+  },
+  "location_distribution": {
+    "Bengaluru": 372,
+    "Pune": 162,
+    "Hyderabad": 148,
+    "Bangalore": 112,
+    "Bangalore ": 79,
+    "Belarus": 65,
+    "Chennai": 52,
+    "Noida": 48,
+    "Gurgaon": 41,
+    "Mumbai": 34,
+    "Kolkata": 20,
+    "Delhi": 18,
+    "New Delhi": 12,
+    "HYD": 10,
+    "Jaipur": 7
+  },
+  "confidence_distribution": {
+    "Medium (0.4-0.6)": 382,
+    "High (0.6-0.8)": 380,
+    "Very High (0.8-1.0)": 325,
+    "Low (0.2-0.4)": 145,
+    "Very Low (0-0.2)": 0
+  },
+  "sample_predictions": [
+    {
+      "Name": "",
+      "Skills": "",
+      "Current Designation": "",
+      "Current Location": "",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.4,
+      "Match_Reason": "General Similarity (matched with: Sagar G)",
+      "Prediction_Factors": "General Similarity"
+    },
+    {
+      "Name": "Durgadharshi M ",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Software Developer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.799,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Designation: software developer (matched with: Jiji B     )",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Designation: software developer"
+    },
+    {
+      "Name": "Anurudh C",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Python and Django Developer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.603,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech"
+    },
+    {
+      "Name": "Prakhar Tripath",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "LANDMARK GROUP",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.6,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech"
+    },
+    {
+      "Name": "Shakthi Prakash C",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Software Engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.803,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Designation: software engineer (matched with: Triveni Itkelwar    )",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Designation: software engineer"
+    },
+    {
+      "Name": "Ajay Pratap Singh",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Project Engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.602,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech (matched with: Sagar G)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech"
+    },
+    {
+      "Name": "Bharath Kumar Thariboina",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Full Stack Developer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.599,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech"
+    },
+    {
+      "Name": "Vivek Singh",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Software Engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.603,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Designation: software engineer | Education: b.tech (matched with: Triveni Itkelwar    )",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Designation: software engineer | Education: b.tech"
+    },
+    {
+      "Name": "Vinay Bhat",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Software Engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.603,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Designation: software engineer | Education: b.tech (matched with: Triveni Itkelwar    )",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Designation: software engineer | Education: b.tech"
+    },
+    {
+      "Name": "sai teja terli",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Developer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.606,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech"
+    },
+    {
+      "Name": "Prakash Kumar",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Software Engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.603,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Designation: software engineer | Education: b.tech (matched with: Triveni Itkelwar    )",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Designation: software engineer | Education: b.tech"
+    },
+    {
+      "Name": "Anusuri Jatin Jai",
+      "Skills": "Full stack Engineers - Java, Springboot",
+      "Current Designation": "software engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.604,
+      "Match_Reason": "Location: bengaluru | Designation: software engineer | Education: b.tech (matched with: Triveni Itkelwar    )",
+      "Prediction_Factors": "Location: bengaluru | Designation: software engineer | Education: b.tech"
+    },
+    {
+      "Name": "PIYUSH GARG",
+      "Skills": "Full stack Engineers - Java, Springboot",
+      "Current Designation": "ASE ",
+      "Current Location": "Belarus",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.802,
+      "Match_Reason": "Education: mca (matched with: Hemanthagowda)",
+      "Prediction_Factors": "Education: mca"
+    },
+    {
+      "Name": "CHANDRADEEP KUMAR",
+      "Skills": "Full stack Engineers - Java, Springboot",
+      "Current Designation": "SE ",
+      "Current Location": "Belarus",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.802,
+      "Match_Reason": "Education: mca (matched with: Hemanthagowda)",
+      "Prediction_Factors": "Education: mca"
+    },
+    {
+      "Name": "TEJESH K",
+      "Skills": "Full stack Engineers - Java, Springboot",
+      "Current Designation": "JAVA DEVELOPER",
+      "Current Location": "Belarus",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.799,
+      "Match_Reason": "Skill: Full stack Engineers (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Skill: Full stack Engineers"
+    },
+    {
+      "Name": "mithun kumar hs ",
+      "Skills": "Full stack Engineers - Java, Springboot",
+      "Current Designation": "JAVA DEVELOPER",
+      "Current Location": "Chennai",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.799,
+      "Match_Reason": "Skill: Full stack Engineers (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Skill: Full stack Engineers"
+    },
+    {
+      "Name": "Ameena tahreen",
+      "Skills": "Python + Playwright",
+      "Current Designation": "QA\u00a0Automation\u00a0Engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-11-25",
+      "Prediction_Confidence": 0.402,
+      "Match_Reason": "Skill: python + playwright | Location: bengaluru | Designation: qa\u00a0automation\u00a0engineer (matched with: Payal Kusum)",
+      "Prediction_Factors": "Skill: python + playwright | Location: bengaluru | Designation: qa\u00a0automation\u00a0engineer"
+    },
+    {
+      "Name": "Bishwaprakash Barik",
+      "Skills": "Python + Playwright",
+      "Current Designation": "Python QA Engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-11-25",
+      "Prediction_Confidence": 0.8,
+      "Match_Reason": "Skill: python + playwright | Location: bengaluru | Education: b.tech (matched with: CHALLA VENKATA NAGA SUNDAR SAI)",
+      "Prediction_Factors": "Skill: python + playwright | Location: bengaluru | Education: b.tech"
+    },
+    {
+      "Name": "neha chhatria",
+      "Skills": "Full stack Engineers - Java, Springboot",
+      "Current Designation": "JAVA DEVELOPER",
+      "Current Location": "Belarus",
+      "Predicted_R1_Date": "2025-11-25",
+      "Prediction_Confidence": 0.798,
+      "Match_Reason": "Skill: Full stack Engineers - Java, Springboot (matched with: Chethan SM)",
+      "Prediction_Factors": "Skill: Full stack Engineers - Java, Springboot"
+    },
+    {
+      "Name": "mukesh kumar chandravanshi",
+      "Skills": "Full stack Engineers - Java, Springboot",
+      "Current Designation": "JAVA DEVELOPER",
+      "Current Location": "Belarus",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.603,
+      "Match_Reason": "Education: b.tech (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Education: b.tech"
+    },
+    {
+      "Name": "sambit ranjan ",
+      "Skills": "Full stack Engineers - Java, Springboot",
+      "Current Designation": "Full Stack Developer",
+      "Current Location": "Belarus",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.601,
+      "Match_Reason": "Education: b.tech (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Education: b.tech"
+    },
+    {
+      "Name": "Basanagouda",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Python Developer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.598,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Designation: python developer (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Designation: python developer"
+    },
+    {
+      "Name": "Sivakrishna Polisetty",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Python\u00a0Software\u00a0Developer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.792,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Designation: python\u00a0software\u00a0developer (matched with: Parameswara Reddy Picchala)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Designation: python\u00a0software\u00a0developer"
+    },
+    {
+      "Name": "Bhanu Prakash",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Python\u00a0Software\u00a0Developer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.792,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Designation: python\u00a0software\u00a0developer (matched with: Parameswara Reddy Picchala)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Designation: python\u00a0software\u00a0developer"
+    },
+    {
+      "Name": "Varsha Rawal ",
+      "Skills": "Full stack Engineers - Java, Springboot",
+      "Current Designation": "Software Engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.611,
+      "Match_Reason": "Location: bengaluru | Designation: software engineer (matched with: Triveni Itkelwar    )",
+      "Prediction_Factors": "Location: bengaluru | Designation: software engineer"
+    },
+    {
+      "Name": "Apurba Bag ",
+      "Skills": "Full stack Engineers - Java, Springboot",
+      "Current Designation": "Java Full Stack Developer ",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.612,
+      "Match_Reason": "Location: bengaluru (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Location: bengaluru"
+    },
+    {
+      "Name": "Bandi Subba Rayudu",
+      "Skills": "Full stack Engineers - Java, Springboot",
+      "Current Designation": "Java Full Stack Developer ",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.803,
+      "Match_Reason": "Location: bengaluru (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Location: bengaluru"
+    },
+    {
+      "Name": "Bendalam Charishma",
+      "Skills": "Full stack Engineers - Java, Springboot",
+      "Current Designation": "Java Full Stack Developer ",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.619,
+      "Match_Reason": "Location: bengaluru (matched with: Triveni Itkelwar    )",
+      "Prediction_Factors": "Location: bengaluru"
+    },
+    {
+      "Name": "Praveen Yadahalli",
+      "Skills": "Full stack Engineers - Java, Springboot",
+      "Current Designation": "System Engineer ",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.798,
+      "Match_Reason": "Location: bengaluru (matched with: Triveni Itkelwar    )",
+      "Prediction_Factors": "Location: bengaluru"
+    },
+    {
+      "Name": "Kunal Joshi",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Software Engineer 2 ",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.6,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru (matched with: Sagar G)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru"
+    },
+    {
+      "Name": "Apoorv Upadhyay",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Python Fullstack Developer ",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.799,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru"
+    },
+    {
+      "Name": "Madivijayata",
+      "Skills": "Python + Playwright",
+      "Current Designation": "Software engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-11-26",
+      "Prediction_Confidence": 0.427,
+      "Match_Reason": "Skill: python + playwright | Location: bengaluru | Designation: software engineer | Education: be (matched with: Sowmya)",
+      "Prediction_Factors": "Skill: python + playwright | Location: bengaluru | Designation: software engineer | Education: be"
+    },
+    {
+      "Name": "Shrutika",
+      "Skills": "Python + Playwright",
+      "Current Designation": "Qualtiy test engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-11-26",
+      "Prediction_Confidence": 0.391,
+      "Match_Reason": "Location: bengaluru (matched with: Sagar G)",
+      "Prediction_Factors": "Location: bengaluru"
+    },
+    {
+      "Name": "Bhavya S",
+      "Skills": "Python + Playwright",
+      "Current Designation": "Test Engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-11-26",
+      "Prediction_Confidence": 0.617,
+      "Match_Reason": "Skill: python + playwright | Designation: test engineer | Education: be (matched with: Shubham )",
+      "Prediction_Factors": "Skill: python + playwright | Designation: test engineer | Education: be"
+    },
+    {
+      "Name": "Kowshik C",
+      "Skills": "Python + Playwright",
+      "Current Designation": "Software Engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-11-25",
+      "Prediction_Confidence": 0.799,
+      "Match_Reason": "Skill: python + playwright | Location: bengaluru | Education: b.e (matched with: Chethan SM)",
+      "Prediction_Factors": "Skill: python + playwright | Location: bengaluru | Education: b.e"
+    },
+    {
+      "Name": "Chandini.M",
+      "Skills": "Python + Playwright",
+      "Current Designation": "Senior Software Engineer\u00a0",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-11-25",
+      "Prediction_Confidence": 0.601,
+      "Match_Reason": "Skill: python + playwright | Location: bengaluru (matched with: Chethan SM)",
+      "Prediction_Factors": "Skill: python + playwright | Location: bengaluru"
+    },
+    {
+      "Name": "Mohit",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Full Stack Developer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.608,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech"
+    },
+    {
+      "Name": "Sibu",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Devops engineer ",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.605,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech (matched with: Sagar G)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech"
+    },
+    {
+      "Name": "Vijay ",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Devops engineer ",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.797,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech (matched with: Triveni Itkelwar    )",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech"
+    },
+    {
+      "Name": "Venkatesh ",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Technical analyst ",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.607,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech"
+    },
+    {
+      "Name": "Abhishek Nayak ",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Devops engineer ",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.599,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru (matched with: Sagar G)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru"
+    },
+    {
+      "Name": "Siresha ",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "SDE",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.628,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru (matched with: Triveni Itkelwar    )",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru"
+    },
+    {
+      "Name": "Puttur Sai Kumar ",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Associate consultant ",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.616,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Education: mca (matched with: Hemanthagowda)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Education: mca"
+    },
+    {
+      "Name": "Ravi ",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Python Developer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.618,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Designation: python developer | Education: b.tech (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Designation: python developer | Education: b.tech"
+    },
+    {
+      "Name": "Shiva Bajpai ",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Snr SE ",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.609,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech (matched with: Vamsikrishna Patra)",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech"
+    },
+    {
+      "Name": "Marlapati Triveni",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Software Engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.634,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Designation: software engineer (matched with: Triveni Itkelwar    )",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Designation: software engineer"
+    },
+    {
+      "Name": "Ramya Eedara",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "System Engineer",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.803,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech (matched with: Triveni Itkelwar    )",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Education: b.tech"
+    },
+    {
+      "Name": "Ashok Katta",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Software Engineer\u00a0",
+      "Current Location": "Bengaluru",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.801,
+      "Match_Reason": "Skill: full stack engineers - python | Location: bengaluru | Designation: software engineer | Education: b.tech (matched with: Triveni Itkelwar    )",
+      "Prediction_Factors": "Skill: full stack engineers - python | Location: bengaluru | Designation: software engineer | Education: b.tech"
+    },
+    {
+      "Name": "Ananth S",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "Software Engineer",
+      "Current Location": "Chennai",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.8,
+      "Match_Reason": "Skill: full stack engineers - python | Designation: software engineer (matched with: Triveni Itkelwar    )",
+      "Prediction_Factors": "Skill: full stack engineers - python | Designation: software engineer"
+    },
+    {
+      "Name": "Rishabh Pravin Jani",
+      "Skills": "Full stack Engineers - Python",
+      "Current Designation": "DevOps Engineer",
+      "Current Location": "Pune",
+      "Predicted_R1_Date": "2025-12-03",
+      "Prediction_Confidence": 0.587,
+      "Match_Reason": "Location: pune | Education: mca (matched with: Vishal Zagade)",
+      "Prediction_Factors": "Location: pune | Education: mca"
+    }
+  ]
+}
